@@ -1,0 +1,12 @@
+.strike{
+    text-decoration: line-through;
+    color: rgb(83, 83, 229);
+}
+.card{
+    margin: auto;
+    /* text-align: center; */
+    padding: 10px;
+    border: 1px solid black;
+    background-color: rgb(226, 252, 252);
+    width: 35vw;
+}

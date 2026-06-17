@@ -1,0 +1,9 @@
+<div class="mb-3" class="card">
+    <h5 class="card-title" [class]="{'strike':!todo.active}">{{ todo.title }}</h5>
+    <p class="card-text">{{ todo.description }}</p>
+    <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1" (click)="onCheckboxClick(todo)">
+    <label class="form-check-label" for="exampleCheck1">Toggle Done</label>
+    </div>
+    <button class="btn btn-sm btn-danger" (click)="onClick(todo)">Delete</button>
+</div>
